@@ -105,7 +105,7 @@ amazon-order-management-and-tracking-system
 ## How It Works
 
 1. **Open Dashboard**
-   * Requesting `http://localhost:8080/amazon-order-management-and-tracking-system/` loads `index.jsp`.
+   * Requesting `http://localhost:8080/amazon-order/` loads `index.jsp`.
 2. **Place Order (`POST order/place`)**
    * Submitting `customerName`, `productName`, and `quantity` creates `ORD-101` in `orders` with status `"Placed"`.
 3. **Track / View Orders (`GET order/track`, `GET orders/all`)**
@@ -117,12 +117,12 @@ amazon-order-management-and-tracking-system
 
 ## Run the Project
 
-1. In Eclipse, ensure **Apache Tomcat v10.1** is configured under **Window >> Preferences >> Server >> Runtime Environments** (Tomcat 9 or older will not work with Spring 6).
+1. In Eclipse, ensure **Apache Tomcat v10.1** is configured under **Window >> Preferences >> Server >> Runtime Environments** (Tomcat 9 or older will not work with Spring 6) and that **Project Properties >> Web Project Settings >> Context root** is set to `amazon-order`.
 2. Right-click the `amazon-order-management-and-tracking-system` project >> **Run As >> Run on Server**.
 3. Select **Apache Tomcat v10.1 Server** and click **Finish**.
-4. Open `http://localhost:8080/amazon-order-management-and-tracking-system/` in your browser to place, track, view, and cancel orders.
+4. Open `http://localhost:8080/amazon-order/` in your browser to place, track, view, and cancel orders.
 
-*(Optional CLI build)*: Run `mvn clean package` and deploy `target/amazon-order-management-and-tracking-system.war` to `<tomcat-10.1>/webapps/`.
+*(Optional CLI build)*: Run `mvn clean package` and deploy the WAR as `amazon-order.war` to `<tomcat-10.1>/webapps/`.
 
 ### Output
 
