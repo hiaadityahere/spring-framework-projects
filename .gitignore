@@ -9,12 +9,15 @@
 *.class
 
 # ==========================================
-# Eclipse IDE files
+# Eclipse IDE & Tomcat files
 # ==========================================
 .metadata/
 .settings/
 .classpath
 .project
+bin/
+Servers/
+/tomcat/
 
 # ==========================================
 # IntelliJ IDEA & VS Code
