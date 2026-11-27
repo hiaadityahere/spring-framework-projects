@@ -95,6 +95,7 @@ spring-framework-projects
 |---|---|---|
 | `pnr-checker` | Front Controller (`DispatcherServlet`), `@Controller`, `@GetMapping`, `@ResponseBody` | [README](./20-spring-web-mvc/00-front-controller/pnr-checker/README.md) |
 | `amazon-order` | Handling `GET` form submissions with `@GetMapping` and `@RequestParam` | [README](./20-spring-web-mvc/10-get-post/amazon-order/README.md) |
+| `amazon-order-management-and-tracking-system` | Multi-endpoint order management (`place`, `track`, `all`, `cancel`) with `@GetMapping`, `@PostMapping`, `@RequestParam` | [README](./20-spring-web-mvc/10-get-post/amazon-order-management-and-tracking-system/README.md) |
 | `instagram-signup` | Handling `POST` form submissions with `@PostMapping` and `@RequestParam` | [README](./20-spring-web-mvc/10-get-post/instagram-signup/README.md) |
 
 ---
