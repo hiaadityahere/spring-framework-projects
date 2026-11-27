@@ -19,7 +19,5 @@ public class Address {
 				"\n\tstate = " + state + 
 				"\n\tcountry=" + country;
 	}
-	
-	
 
 }
