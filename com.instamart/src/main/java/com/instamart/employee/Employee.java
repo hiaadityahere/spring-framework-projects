@@ -14,6 +14,8 @@ public class Employee {
 	
 	private int id;
 	private String name;
+	private Address address;
+	
 	public int getId() {
 		return id;
 	}
@@ -26,6 +28,13 @@ public class Employee {
 	public void setName(String name) {
 		this.name = name;
 	}
+	public Address getAddress() {
+		return address;
+	}
+	public void setAddress(Address address) {
+		this.address = address;
+	}
+	
 	
 	
 }
