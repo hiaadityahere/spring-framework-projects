@@ -133,7 +133,7 @@ Email : alpha@example.com
 1. Open a terminal and run:
    ```bash
    git clone https://github.com/hiaadityahere/spring-framework-projects.git
-   cd spring-framework-projects/20-spring-web-mvc/10-get-post/instagram-signup
+   cd spring-framework-projects/20-spring-web-mvc/10-ways-to-send-data-from-client-to-server/00-request-param/instagram-signup
    ```
 2. Open Eclipse and go to **File >> Import >> Maven >> Existing Maven Projects >> Next**.
 3. Click **Browse**, select the `instagram-signup` project folder, and click **Finish**.
