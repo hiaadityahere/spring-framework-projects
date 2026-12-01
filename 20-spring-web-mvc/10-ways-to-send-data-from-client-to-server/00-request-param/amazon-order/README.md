@@ -97,7 +97,7 @@ amazon-order
 ## How It Works
 
 1. **Client Opens Order Tracking Page**
-   * Requesting `http://localhost:8080/amazon-order/` renders `index.jsp` with the **Track Your Order** form.
+   * Requesting `http://localhost:8080/amazon-order1/` renders `index.jsp` with the **Track Your Order** form.
 2. **Form Submits `GET /order-status`**
    * Submitting an Order ID sends a `GET` request (such as `/order-status?orderId=ORD-123456789`) to the `amazon-order` `DispatcherServlet`.
 3. **Bind Parameter & Respond**
@@ -107,12 +107,21 @@ amazon-order
 
 ## Run the Project
 
-1. In Eclipse, ensure **Apache Tomcat v10.1** is configured under **Window >> Preferences >> Server >> Runtime Environments** (Tomcat 9 or older will not work with Spring 6).
+> **Note (Modified URL & Context Root):** For testing purposes (and to avoid URL conflicts with `amazon-order-management-and-tracking-system` on the same Tomcat server), the URL was changed from the `pom.xml` default (`http://localhost:8080/amazon-order/`) to **`http://localhost:8080/amazon-order1/`**.
+>
+> Because `.settings/` is excluded by `.gitignore`, a fresh clone defaults to `/amazon-order/`. To use the new URL without getting a `404` error, update the Context Root in Eclipse:
+> 1. Right-click the `amazon-order` project >> **Properties**.
+> 2. Select **Web Project Settings**.
+> 3. Change **Context root** to `amazon-order1`.
+> 4. Click **Apply and Close**.
+> 5. If the project was already added to Tomcat, remove and re-add it (or clean the Tomcat server) before running.
+
+1. In Eclipse, ensure **Apache Tomcat v10.1** is configured under **Window >> Preferences >> Server >> Runtime Environments** (Tomcat 9 or older will not work with Spring 6) and set the **Context root** to `amazon-order1` using the steps above.
 2. Right-click the `amazon-order` project >> **Run As >> Run on Server**.
 3. Select **Apache Tomcat v10.1 Server** and click **Finish**.
-4. Open `http://localhost:8080/amazon-order/` in your browser, enter an Order ID (e.g., `ORD-123456789` or `ORD-200`), and click **Check Order Status**.
+4. Open `http://localhost:8080/amazon-order1/` in your browser, enter an Order ID (e.g., `ORD-123456789` or `ORD-200`), and click **Check Order Status**.
 
-*(Optional CLI build)*: Run `mvn clean package` and deploy `target/amazon-order.war` to `<tomcat-10.1>/webapps/`.
+*(Optional CLI build)*: Run `mvn clean package` and deploy the WAR as `amazon-order1.war` to `<tomcat-10.1>/webapps/`.
 
 ### Output
 
@@ -139,12 +148,13 @@ Order Placed
 1. Open a terminal and run:
    ```bash
    git clone https://github.com/hiaadityahere/spring-framework-projects.git
-   cd spring-framework-projects/20-spring-web-mvc/10-get-post/amazon-order
+   cd spring-framework-projects/20-spring-web-mvc/10-ways-to-send-data-from-client-to-server/00-request-param/amazon-order
    ```
 2. Open Eclipse and go to **File >> Import >> Maven >> Existing Maven Projects >> Next**.
 3. Click **Browse**, select the `amazon-order` project folder, and click **Finish**.
 4. Wait for Maven to download the dependencies, or right-click the project >> **Maven >> Update Project** (Alt+F5).
-5. Ensure **Apache Tomcat v10.1** is configured in Eclipse, then right-click the project >> **Run As >> Run on Server**.
+5. Change the **Context root** to `amazon-order1` (**Right-click project >> Properties >> Web Project Settings >> Context root** -> `amazon-order1` -> **Apply and Close**) so `http://localhost:8080/amazon-order1/` works without a `404` error.
+6. Ensure **Apache Tomcat v10.1** is configured in Eclipse, then right-click the project >> **Run As >> Run on Server**.
 
 ## Author
 
