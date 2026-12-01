@@ -36,7 +36,11 @@ spring-framework-projects
 │   └── 30-qualifier-primary
 ├── 20-spring-web-mvc
 │   ├── 00-front-controller
-│   └── 10-get-post
+│   ├── 10-ways-to-send-data-from-client-to-server
+│   │   ├── 00-request-param
+│   │   ├── 10-path-variable
+│   │   └── 20-model-attribute
+│   └── 20-returning-views-from-controller
 ├── .gitignore
 └── README.md
 ```
@@ -91,12 +95,28 @@ spring-framework-projects
 
 ### 2. Spring Web MVC (`20-spring-web-mvc`)
 
+#### Front Controller (`00-front-controller`)
+
 | Project | Concept | Docs |
 |---|---|---|
 | `pnr-checker` | Front Controller (`DispatcherServlet`), `@Controller`, `@GetMapping`, `@ResponseBody` | [README](./20-spring-web-mvc/00-front-controller/pnr-checker/README.md) |
-| `amazon-order` | Handling `GET` form submissions with `@GetMapping` and `@RequestParam` | [README](./20-spring-web-mvc/10-get-post/amazon-order/README.md) |
-| `amazon-order-management-and-tracking-system` | Multi-endpoint order management (`place`, `track`, `all`, `cancel`) with `@GetMapping`, `@PostMapping`, `@RequestParam` | [README](./20-spring-web-mvc/10-get-post/amazon-order-management-and-tracking-system/README.md) |
-| `instagram-signup` | Handling `POST` form submissions with `@PostMapping` and `@RequestParam` | [README](./20-spring-web-mvc/10-get-post/instagram-signup/README.md) |
+
+#### Sending Data from Client to Server (`10-ways-to-send-data-from-client-to-server`)
+
+| Project | Concept | Docs |
+|---|---|---|
+| `amazon-order` | Handling `GET` form submissions with `@GetMapping` and `@RequestParam` | [README](./20-spring-web-mvc/10-ways-to-send-data-from-client-to-server/00-request-param/amazon-order/README.md) |
+| `amazon-order-management-and-tracking-system` | Multi-endpoint order management (`place`, `track`, `all`, `cancel`) with `@GetMapping`, `@PostMapping`, `@RequestParam` | [README](./20-spring-web-mvc/10-ways-to-send-data-from-client-to-server/00-request-param/amazon-order-management-and-tracking-system/README.md) |
+| `instagram-signup` | Handling `POST` form submissions with `@PostMapping` and `@RequestParam` | [README](./20-spring-web-mvc/10-ways-to-send-data-from-client-to-server/00-request-param/instagram-signup/README.md) |
+| `food-delivery-order-tracker` | Extracting dynamic URL segments using `@PathVariable` and `@RequestMapping` | [README](./20-spring-web-mvc/10-ways-to-send-data-from-client-to-server/10-path-variable/food-delivery-order-tracker/README.md) |
+| `railway-pnr-status-checker` | Binding `POST` form fields to a POJO (`Booking`) using `@ModelAttribute` | [README](./20-spring-web-mvc/10-ways-to-send-data-from-client-to-server/20-model-attribute/railway-pnr-status-checker/railway-pnr-status-checker/README.md) |
+
+#### Returning Views from Controller (`20-returning-views-from-controller`)
+
+| Project | Concept | Docs |
+|---|---|---|
+| `order-status` | Returning logical view names via `InternalResourceViewResolver` and passing `Model` attributes to JSP | [README](./20-spring-web-mvc/20-returning-views-from-controller/order-status/order-status/README.md) |
+| `rapido-project` (`rapido-booking`) | Multi-page booking flow with `@ModelAttribute`, `Model`, and JSP views | [README](./20-spring-web-mvc/20-returning-views-from-controller/rapido-project/README.md) |
 
 ---
 
