@@ -115,6 +115,7 @@ spring-framework-projects
 
 | Project | Concept | Docs |
 |---|---|---|
+| `employee-mgmt` | Employee registration with `@ModelAttribute`, `Model`, and `InternalResourceViewResolver` JSP view | [README](./20-spring-web-mvc/20-returning-views-from-controller/employee-management-system/employee-mgmt/README.md) |
 | `order-status` | Returning logical view names via `InternalResourceViewResolver` and passing `Model` attributes to JSP | [README](./20-spring-web-mvc/20-returning-views-from-controller/order-status/order-status/README.md) |
 | `rapido-project` (`rapido-booking`) | Multi-page booking flow with `@ModelAttribute`, `Model`, and JSP views | [README](./20-spring-web-mvc/20-returning-views-from-controller/rapido-project/README.md) |
 
